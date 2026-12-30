@@ -224,8 +224,9 @@ body {
   padding: 40px;
   width: 410px;
 }
-.result-container .result-img {
-  width: 110px;
+.result-container .result-icon {
+  color: #5145BA;
+  font-size: 64px;
 }
 .result-container .result-title {
   margin-top: 30px;
@@ -269,4 +270,4 @@ body {
   .result-container .result-title {
     font-size: 1.4rem;
   }
-}
+}
